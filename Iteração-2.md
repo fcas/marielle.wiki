@@ -25,7 +25,7 @@
 
 **Como um** cidadão **eu quero** me informar sobre regiões com alto índice de violência **de forma a** correr menos riscos.
 
-**Como um** cidadão que foi alvo de violência **eu quero** saber onde ficam instituições de socorro e apoio **de forma a** buscar dessas instituições.
+**Como um** cidadão que foi alvo de violência **eu quero** saber onde ficam instituições de socorro e apoio **de forma a** buscar ajuda dessas instituições.
 
 ### Legenda
 ```diff
