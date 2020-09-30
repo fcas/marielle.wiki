@@ -11,4 +11,11 @@
 1. Ideação da interface em relação ao usuário final
 2. Implementação das telas da aplicação para cadastro e de listagem dos registros
 
+### Exploração e visualização das bases de dados ([marielle-superset](https://github.com/fcas/marielle-superset))
+1. Setup do Superset no Heroku
+2. Registro de novos usuários no Superset
+3. Configuração do reCAPTCHA
+4. Migração do banco para o PostgreSQL (WIP)
+5. Autenticação de usuários no Superset (WIP)
+
 ![ideação da interface](https://github.com/fcas/marielle/blob/master/doc/marielle-board.svg)
