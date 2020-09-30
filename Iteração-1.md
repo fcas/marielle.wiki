@@ -15,7 +15,8 @@
 1. Setup do Superset no Heroku
 2. Registro de novos usuários no Superset
 3. Configuração do reCAPTCHA
-4. Migração do banco para o PostgreSQL (WIP)
-5. Autenticação de usuários no Superset (WIP)
+4. Migração do banco para o PostgreSQL
+5. Autenticação de usuários no Superset
+6. Integração com a base de dados da app marielle
 
 ![ideação da interface](https://github.com/fcas/marielle/blob/master/doc/marielle-board.svg)
