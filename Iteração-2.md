@@ -1,6 +1,7 @@
 ## Histórias
 
 **Como um** órgão governamental **eu quero** consultar ocorrências de violência **de forma a** manter as bases de informação atualizadas.
+
 **Como um** órgão governamental **eu quero** registrar múltiplas ocorrências de violência **de forma a** manter as bases de informação atualizadas.
 ```diff
 + Definição da API RESTful isolada do frontend
@@ -23,6 +24,7 @@
 ```
 
 **Como um** cidadão **eu quero** me informar sobre regiões com alto índice de violência **de forma a** correr menos riscos.
+
 **Como um** cidadão que foi alvo de violência **eu quero** saber onde ficam instituições de socorro e apoio **de forma a** buscar dessas instituições.
 
 ### Legenda
